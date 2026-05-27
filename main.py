@@ -52,6 +52,27 @@ students = [
         "email": "andres.martinez@email.com",
         "program": "Producción Multimedia",
         "active": False
+    },
+    {
+        "id": 3,
+        "name": "Carlos Pérez",
+        "email": "carlos.perez@email.com",
+        "program": "Gestión de Redes de Datos",
+        "active": True
+    },
+    {
+        "id": 4,
+        "name": "Mariana Rodríguez",
+        "email": "mariana.rodriguez@email.com",
+        "program": "Análisis y Desarrollo de Software",
+        "active": True
+    },
+    {
+        "id": 5,
+        "name": "Juan Esteban López",
+        "email": "juan.lopez@email.com",
+        "program": "Producción Multimedia",
+        "active": False
     }
 ]
 
